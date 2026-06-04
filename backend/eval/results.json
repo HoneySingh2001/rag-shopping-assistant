@@ -1,0 +1,72 @@
+[
+  {
+    "question": "I need wireless headphones for the gym under $200",
+    "ground_truth": "Wireless headphones suitable for gym use with good battery life and sweat resistance under $200",
+    "answer": "Here are some wireless headphones for the gym under $200 from Sennheiser that you might like: \n1. Sennheiser 450BT Pro 2 ($158.68) - Active noise cancellation, aptX codec support, and a 30-hour battery life.\n2. Sennheiser 450BT Pro 2 ($100.01) - Similar features as the first one but at a lower price point.",
+    "products_found": 2,
+    "top_product": "Sennheiser 450BT Pro 2",
+    "top_price": 158.68,
+    "query_rewrite": "wireless headphones for gym under $200",
+    "follow_ups": [
+      "Would you like to know more about the Sennheiser 450BT Pro 2 ($158.68)?",
+      "How about checking out the Sennheiser 450BT Pro 2 ($100.01)?",
+      "Are there any specific features you're looking for in a gym headphone besides wireless and under $200?"
+    ]
+  },
+  {
+    "question": "Best laptop for a programming student",
+    "ground_truth": "A laptop with good processor, sufficient RAM, long battery life suitable for coding",
+    "answer": "I found three laptops that are suitable for a programming student. Each of these laptops comes equipped with an AMD Ryzen 5 processor, 8GB RAM, and 256GB SSD, which should provide a good balance between performance and affordability for your programming needs.",
+    "products_found": 3,
+    "top_product": "Lenovo IdeaPad 3",
+    "top_price": 416.36,
+    "query_rewrite": "Best laptops with AMD Ryzen 5, 8GB RAM, and 256GB SSD for programming students",
+    "follow_ups": [
+      "Would you like to know more about any specific laptop?",
+      "Are there any additional features or brands that you prefer?",
+      "What is your budget range for a laptop?"
+    ]
+  },
+  {
+    "question": "Noise canceling headphones under $300",
+    "ground_truth": "Headphones with active noise cancellation technology priced under $300",
+    "answer": "Here are some noise canceling headphones under $300 that match your needs: \n1. Anker 45 Plus 3 ($198.90) - This product offers legendary Bose noise cancellation, high-fidelity audio, and a comfortable fit at a lower price point compared to the other options.\n2. Bose QuietComfort 45 ($255.77) - Known for their exceptional noise cancellation technology, this headphone provides high-fidelity audio and a comfortable fit.\n3. Sennheiser 45 Air 5 ($242.99) - Another great option with legendary Bose noise cancellation, high-fidelity audio, and a comfortable fit.",
+    "products_found": 3,
+    "top_product": "Anker 45 Plus 3",
+    "top_price": 198.9,
+    "query_rewrite": "Noise canceling headphones under $300 with high-fidelity audio and comfortable fit",
+    "follow_ups": [
+      "Are you interested in the Anker 45 Plus 3 for its lower price?",
+      "Would you prefer the Bose QuietComfort 45 for its renowned noise cancellation technology?",
+      "The Sennheiser 45 Air 5 also offers legendary Bose noise cancellation. Would you like more information about it?"
+    ]
+  },
+  {
+    "question": "Smartphone with best camera under $800",
+    "ground_truth": "A smartphone with high megapixel camera and good photo quality under $800",
+    "answer": "I found three smartphones with the best camera under $800. The Motorola 12 Max 2 and Motorola 12 Max 4 both have Hasselblad cameras and Snapdragon 8 Gen 3 processors, which are great for photography. However, they are slightly over your budget. The Samsung Ultra Pro 2 is within your budget and also features a 200MP camera, S Pen, Snapdragon 8 Gen 3 processor, and a 5000mAh battery.",
+    "products_found": 3,
+    "top_product": "Motorola 12 Max 2",
+    "top_price": 908.64,
+    "query_rewrite": "Smartphones with top-tier cameras under $800",
+    "follow_ups": [
+      "Would you like more details about the Samsung Ultra Pro 2?",
+      "Are you open to considering the Motorola 12 Max 4 even though it's slightly over your budget?",
+      "If the price is not a concern, would you prefer to consider the Motorola 12 Max 2?"
+    ]
+  },
+  {
+    "question": "Gaming setup under $1000",
+    "ground_truth": "Gaming equipment including monitor, peripherals suitable for gaming within $1000 budget",
+    "answer": "Here are some gaming setups under $1000 that match your query. All of these offer 4K gaming at up to 120fps with 1TB SSD and backward compatibility.",
+    "products_found": 3,
+    "top_product": "Logitech X Plus 3",
+    "top_price": 449.34,
+    "query_rewrite": "Gaming setup under $1000 with 4K gaming, 1TB SSD, backward compatibility, and rated highly by customers",
+    "follow_ups": [
+      "Which brand do you prefer, Logitech or SteelSeries?",
+      "Are you looking for a higher-rated product or one that's more budget-friendly?",
+      "Do you need additional accessories like a keyboard and mouse?"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/faiss_index/
+node_modules/
+dist/
+.DS_Store
+*.bin
+*.pt
